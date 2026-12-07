@@ -1032,5 +1032,8 @@ def handle_callbacks(call):
         )
         bot.answer_callback_query(call.id)
 
+
 print("⚡️ DEV X HOST is online and waiting...")
-bot.infinity_polling()
+
+bot.remove_webhook()
+bot.infinity_polling(skip_pending=True)
